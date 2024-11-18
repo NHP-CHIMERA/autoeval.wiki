@@ -18,7 +18,7 @@ Within our project, the Iterator pattern is used within our file-handling operat
 
  
 ## Factory
-A Creational Pattern that simplifies object creation by providing a unified interface through abstract factory classes.Throughout our project concrete factories encapsulate the logic for creating specific objects, allowing clients to create these objects without dealing with the complexities of instantiation.
+A Creational Pattern that simplifies object creation by providing a unified interface through abstract factory classes.Throughout our project concrete factories encapsulate the logic for creating specific AssignmentTest objects, allowing clients to create these objects without dealing with the complexities of instantiation.
 
 
 ### UML Diagram
