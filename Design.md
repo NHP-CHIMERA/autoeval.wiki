@@ -14,6 +14,8 @@ Within our project, the Iterator pattern is used within our file-handling operat
 
 
 ### UML Diagram
+![image](https://github.com/user-attachments/assets/1dd39c43-0200-4d10-adcb-1786df16853e)
+
 
 
  
