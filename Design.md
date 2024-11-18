@@ -1,7 +1,7 @@
 # Design 
 ## Design Patterns
 ## Facade
-A Structural Pattern that involves creating a unified interface that abstracts the complexities of the underlying subsystem, allowing clients to interact with the subsystem more easily. Our Facade class is designed for evaluating student assignments. It streamlines the evaluation process by encapsulating multiple steps, including:
+A Structural Pattern that involves creating a unified interface that abstracts the complexities of the underlying subsystem, allowing clients to interact with the subsystem more easily. Our Facade classes is designed for evaluating student assignments. It streamlines the evaluation process by encapsulating multiple steps, including:
   - Checking if the required files are present
   - Running program-level tests
   - Performing class-level tests for each student's assignment
@@ -18,6 +18,8 @@ Within our project, the Iterator pattern is used within our file-handling operat
 
  
 ## Factory
+A Creational Pattern that simplifies object creation by providing a unified interface through abstract factory classes.Throughout our project concrete factories encapsulate the logic for creating specific objects, allowing clients to create these objects without dealing with the complexities of instantiation.
+
 
 ### UML Diagram
 
