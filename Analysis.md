@@ -12,6 +12,7 @@ Case: Submission of directory
 
 
 Actors: Tutor/Grader, Auto Evaluation System.
+
 Assumptions: The directory is accessible to the system, the system has no I/O exceptions.
 
 
@@ -21,6 +22,7 @@ Description: A tutor provides the directory in which the files to be evaluated e
 Case: Incorrect Directory 
 
 Actors: Tutor/Grader, Auto Evaluation System.
+
 Assumptions: The directory is accessible to the system, the system has no I/O exceptions, the tutor provides an incorrect folder to the system.
 
 Description: A tutor provides the directory for an incorrect assignment folder. If the contents are zipped, they will be unzipped by the auto evaluation system however, an error will be displayed since the files do not align with the grading scheme. The tutor will then be asked to provide another directory.
