@@ -7,7 +7,17 @@
 1. The system should not take more than 0.05 seconds per assignment evaluation
 
 ## Use Cases
+### Case 1
+Case: Submission of directory 
+Actors: Tutor/Grader, Auto Evaluation System.
 
+Description: A tutor provides the directory in which the files to be evaluated exist. If the directory does not exist the System will notify the user. If the directory exists and contains at least one zipped assignment, the system will unzip the necessary folder and run the test cases against them.
+
+### Case 2
+Case: Incorrect Directory 
+Actors: Tutor/Grader, Auto Evaluation System.
+
+Description: A tutor provides the directory for a different assignment folder.  If the contents are zipped, they will be unzipped by the auto evaluation system, however an error will be displayed since the files do not align with the grading scheme.
 
 ## Target Students
 * Students enrolled in Dr.Phaedra Mohammed's Object Oriented Programming class of 2023
