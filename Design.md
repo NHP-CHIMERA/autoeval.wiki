@@ -8,6 +8,7 @@ Within our project, the Iterator pattern is used within our file-handling operat
 
 ### UML Diagram
 
+![iterator](https://github.com/user-attachments/assets/897edff0-d0e4-4c6f-8875-97a5cf04d7c8)
 
 
  
