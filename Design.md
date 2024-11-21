@@ -1,12 +1,5 @@
 # Design 
 ## Design Patterns
-## Facade
-A Structural Pattern that involves creating a unified interface that abstracts the complexities of the underlying subsystem, allowing clients to interact with the subsystem more easily. Our Facade classes is designed for evaluating student assignments. It streamlines the evaluation process by encapsulating multiple steps, including:
-  - Checking if the required files are present
-  - Running program-level tests
-  - Performing class-level tests for each student's assignment
-
-### UML Diagram
 
 ## Iterator
 A Behavioural Pattern that provides a way to access the elements of an aggregate object without exposing its underlying representation.
