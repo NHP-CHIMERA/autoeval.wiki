@@ -5,5 +5,3 @@
 2. Hit enter
 #### Setup Requirements
 * A directory containing the student's assignments
-### Running for other Java Assignments
-1. 
