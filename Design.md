@@ -50,8 +50,10 @@ It is demonstrated in our code as listed below:
 ## Iterator
 * The behaviour of an iterator can be easily extended without modifying the existing collection class
 
-# Liskov Substitution Principle:
-*The iterator pattern implements a common interface Directory Aggregate, Directory Iterator
+# LSP:
+* The iterator pattern implements a common interface Directory Aggregate, Directory Iterator
+* The factory pattern typically returns products that adhere to a common interface or superclass, allowing the substitution of one product for another 
+* Subclasses of AssignmentTestFactory in the assignmenttests package can override createTest and provide specific implementations of AssignmentTest
 
 # Interface Segregation Principle
 * Our Iterators have a minimalistic interface that focuses on the specific purpose of the traversal(unzipping the file)
