@@ -34,20 +34,19 @@ The **SOLID** principles are a set of five design principles in object-oriented 
 * Interface Segregation Principle (ISP)
 * Dependency Inversion Principle (DIP)
 
-It is demonstrated in our code as listed below:
-# SRP:
-## Facade design pattern
+# SRP
+### Facade design pattern:
 * Provides a simplified interface to a subsystem, ensuring that complex subsystems don’t take on responsibilities unrelated to their core purpose
 * Eg- public class ApplicationExecutor of the com.grp10 package: adheres to this principle as it only has one responsibility- managing the execution flow of assignment evaluation. Responsibilities such as file handling, evaluation, and report generation are delegated to specialized classes (FileHandler, AssignmentEvaluator, and PdfReportGenerator respectively). This separation makes each class responsible for a distinct aspect of the functionality.
 
-## Iterator design pattern
+### Iterator design pattern:
 * Separates the traversal logic of the collection(zipped files) from the collection's implementation
 
 # OCP:
-## public class FileHandler of the filehandler package
+### public class FileHandler of the filehandler package
 * Adheres to this principle as it is open for extension but closed for modification. It relies on abstractions, like DirectoryIterator, making it easier to extend functionality (e.g., adding support for other file formats) without modifying FileHandler. If DirectoryIterator is replaced or extended with another iterator, the FileHandler logic can remain unchanged as long as the interface or method signatures are consistent.
 
-## Iterator
+### Iterator
 * The behaviour of an iterator can be easily extended without modifying the existing collection class
 
 # LSP:
@@ -59,8 +58,9 @@ It is demonstrated in our code as listed below:
 * Our Iterators have a minimalistic interface that focuses on the specific purpose of the traversal(unzipping the file)
 
 
-# Dependency Inversion Principle
-*File Handler and File Operations Helpers depend on the iterator abstraction rather than the specific details of the files/directories or iterator implementations.
+# Dependency Inversion Principle: 
+* File Handler and File Operations Helpers depend on the iterator abstraction rather than the specific details of the files/directories or iterator implementations.
+* By providing an abstract factory in AssignmentTestFactory in the assignmenttests package, the code ensures that other parts of the system can depend on the AssignmentTestFactory abstraction rather than concrete implementations.
 
 
 
