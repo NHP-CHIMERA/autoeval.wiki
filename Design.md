@@ -36,4 +36,28 @@ The **SOLID **principles are a set of five design principles in object-oriented 
 
 Where it can be found in our code are as follows:
 1. SRP- In our code, the public class ApplicationExecutor of the com.grp10 package adheres to this principle as it only has one responsibility- managing the execution flow of extracting student assignments and evaluating them.
+##Iterator
+* Separates the traversal logic of the collection(zipped files) from the collection's implementation
+
+
+
 ![](C:\Users\felix\Downloads\ApplicationExecutor_page-0001.jpg)
+
+
+2. Open/Closed Principle
+##Iterator
+* The behaviour of an iterator can be easily extended without modifying the existing collection class
+
+
+3. Liskov Substitution Principle
+##Iterator
+Implements a common interface Directory Aggregate, Directory Iterator
+
+4.Interface Segregation Principle
+
+
+
+5. Dependency Inversion Principle
+
+
+
