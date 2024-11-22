@@ -26,3 +26,15 @@ A Structural Design Pattern that provides a simple interface to a complex subsys
 ![image](https://github.com/user-attachments/assets/8ab60007-bb22-465e-9955-36c21f632913)
 
 ## Conformance to SOLID Design Principles
+The **SOLID **principles are a set of five design principles in object-oriented programming that help developers create more maintainable, understandable, and flexible software. 
+
+**SOLID **stands for:
+* Single Responsibility Principle (SRP)- 
+* Open/Closed Principle (OCP)
+* Liskov Substitution Principle (LSP)
+* Interface Segregation Principle (ISP)
+* Dependency Inversion Principle (DIP)
+
+Where it can be found in our code are as follows:
+1. SRP- In our code, the public class ApplicationExecutor of the com.grp10 package adheres to this principle as it only has one responsibility- managing the execution flow of extracting student assignments and evaluating them.
+![](C:\Users\felix\Downloads\ApplicationExecutor_page-0001.jpg)
