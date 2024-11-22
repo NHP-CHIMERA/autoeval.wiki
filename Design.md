@@ -45,19 +45,22 @@ Where it can be found in our code are as follows:
 
 
 2. Open/Closed Principle
-##Iterator
+
 * The behaviour of an iterator can be easily extended without modifying the existing collection class
 
 
 3. Liskov Substitution Principle
-##Iterator
-Implements a common interface Directory Aggregate, Directory Iterator
 
-4.Interface Segregation Principle
+*The iterator pattern implements a common interface Directory Aggregate, Directory Iterator
 
+4. Interface Segregation Principle
+
+* Our Iterators have a minimalistic interface that focuses on the specific purpose of the traversal(unzipping the file)
 
 
 5. Dependency Inversion Principle
+*File Handler and File Operations Helpers depend on the iterator abstraction rather than the specific details of the files/directories or iterator implementations.
+
 
 
 
