@@ -35,31 +35,29 @@ The **SOLID** principles are a set of five design principles in object-oriented 
 * Dependency Inversion Principle (DIP)
 
 It is demonstrated in our code as listed below:
-1. SRP:
-# Facade design pattern
+# SRP:
+## Facade design pattern
 * Provides a simplified interface to a subsystem, ensuring that complex subsystems don’t take on responsibilities unrelated to their core purpose
 * Eg- public class ApplicationExecutor of the com.grp10 package: adheres to this principle as it only has one responsibility- managing the execution flow of assignment evaluation. Responsibilities such as file handling, evaluation, and report generation are delegated to specialized classes (FileHandler, AssignmentEvaluator, and PdfReportGenerator respectively). This separation makes each class responsible for a distinct aspect of the functionality.
 
-# Iterator design pattern
+## Iterator design pattern
 * Separates the traversal logic of the collection(zipped files) from the collection's implementation
 
-2. OCP:
-# public class FileHandler of the filehandler package
+# OCP:
+## public class FileHandler of the filehandler package
 * Adheres to this principle as it is open for extension but closed for modification. It relies on abstractions, like DirectoryIterator, making it easier to extend functionality (e.g., adding support for other file formats) without modifying FileHandler. If DirectoryIterator is replaced or extended with another iterator, the FileHandler logic can remain unchanged as long as the interface or method signatures are consistent.
 
-# Iterator
+## Iterator
 * The behaviour of an iterator can be easily extended without modifying the existing collection class
 
-3. Liskov Substitution Principle
-
+# Liskov Substitution Principle:
 *The iterator pattern implements a common interface Directory Aggregate, Directory Iterator
 
-4. Interface Segregation Principle
-
+# Interface Segregation Principle
 * Our Iterators have a minimalistic interface that focuses on the specific purpose of the traversal(unzipping the file)
 
 
-5. Dependency Inversion Principle
+# Dependency Inversion Principle
 *File Handler and File Operations Helpers depend on the iterator abstraction rather than the specific details of the files/directories or iterator implementations.
 
 
