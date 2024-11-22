@@ -34,20 +34,21 @@ The **SOLID **principles are a set of five design principles in object-oriented 
 * Interface Segregation Principle (ISP)
 * Dependency Inversion Principle (DIP)
 
-Where it can be found in our code are as follows:
-1. SRP- In our code, the public class ApplicationExecutor of the com.grp10 package adheres to this principle as it only has one responsibility- managing the execution flow of extracting student assignments and evaluating them.
+It is demonstrated in our code as listed below:
+1. SRP:
+##Facade design pattern
+* Provides a simplified interface to a subsystem, ensuring that complex subsystems don’t take on responsibilities unrelated to their core purpose
+
+##public class ApplicationExecutor of the com.grp10 package
+* Adheres to this principle as it only has one responsibility- managing the execution flow of assignment evaluation. Responsibilities such as file handling, evaluation, and report generation are delegated to specialized classes (FileHandler, AssignmentEvaluator, and PdfReportGenerator respectively). This separation makes each class responsible for a distinct aspect of the functionality.
+
 ##Iterator
 * Separates the traversal logic of the collection(zipped files) from the collection's implementation
 
+2. OCP- public class FileHandler of the filehandler package adheres to this principle as it is open for extension but closed for modification. It relies on abstractions, like DirectoryIterator, making it easier to extend functionality (e.g., adding support for other file formats) without modifying FileHandler. If DirectoryIterator is replaced or extended with another iterator, the FileHandler logic can remain unchanged as long as the interface or method signatures are consistent.
 
-
-![](C:\Users\felix\Downloads\ApplicationExecutor_page-0001.jpg)
-
-
-2. Open/Closed Principle
-
+##Iterator
 * The behaviour of an iterator can be easily extended without modifying the existing collection class
-
 
 3. Liskov Substitution Principle
 
