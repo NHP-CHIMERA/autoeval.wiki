@@ -35,7 +35,7 @@ The **SOLID** principles are a set of five design principles in object-oriented 
 * Dependency Inversion Principle (DIP)
 
 # SRP
-*Facade design pattern: Provides a simplified interface to a subsystem, ensuring that complex subsystems don’t take on responsibilities unrelated to their core purpose. Eg- public class ApplicationExecutor of the com.grp10 package: adheres to this principle as it only has one responsibility- managing the execution flow of assignment evaluation. Responsibilities such as file handling, evaluation, and report generation are delegated to specialized classes (FileHandler, AssignmentEvaluator, and PdfReportGenerator respectively). This separation makes each class responsible for a distinct aspect of the functionality
+* Facade design pattern: Provides a simplified interface to a subsystem, ensuring that complex subsystems don’t take on responsibilities unrelated to their core purpose. Eg- public class ApplicationExecutor of the com.grp10 package: adheres to this principle as it only has one responsibility- managing the execution flow of assignment evaluation. Responsibilities such as file handling, evaluation, and report generation are delegated to specialized classes (FileHandler, AssignmentEvaluator, and PdfReportGenerator respectively). This separation makes each class responsible for a distinct aspect of the functionality
 * Iterator design pattern: Separates the traversal logic of the collection(zipped files) from the collection's implementation
 
 # OCP:
