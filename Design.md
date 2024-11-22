@@ -5,19 +5,6 @@
 A Behavioural Pattern that provides a way to access the elements of an aggregate object without exposing its underlying representation.
 Within our project, the Iterator pattern is used within our file-handling operation to unzip multiple zipped files and folders.
 
-###Aid in SOLID Design Principles
-#### Single Responsibility 
-* Separates the traversal logic of the collection(zipped files) from the collection's implementation
-
-
-#### Open Closed Principle
-* The behaviour of an iterator can be easily extended without modifying the existing collection class
-
-####Interface Segregation 
-* Our Iterators have a minimalistic interface that focuses on the specific purpose of the traversal(unzipping the file)
-
-
-
 ## UML Diagram
 
 ![image](https://github.com/user-attachments/assets/f7809f1c-8ce6-4985-a834-77a9f55f999e)
