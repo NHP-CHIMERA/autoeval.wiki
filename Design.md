@@ -25,9 +25,9 @@ A Structural Design Pattern that provides a simple interface to a complex subsys
 ![image](https://github.com/user-attachments/assets/8ab60007-bb22-465e-9955-36c21f632913)
 
 ## Conformance to SOLID Design Principles
-The **SOLID **principles are a set of five design principles in object-oriented programming that help developers create more maintainable, understandable, and flexible software. 
+The **SOLID** principles are a set of five design principles in object-oriented programming that help developers create more maintainable, understandable, and flexible software. 
 
-**SOLID **stands for:
+**SOLID** stands for:
 * Single Responsibility Principle (SRP)- 
 * Open/Closed Principle (OCP)
 * Liskov Substitution Principle (LSP)
@@ -36,18 +36,18 @@ The **SOLID **principles are a set of five design principles in object-oriented 
 
 It is demonstrated in our code as listed below:
 1. SRP:
-##Facade design pattern
+## Facade design pattern
 * Provides a simplified interface to a subsystem, ensuring that complex subsystems don’t take on responsibilities unrelated to their core purpose
 
-##public class ApplicationExecutor of the com.grp10 package
+## public class ApplicationExecutor of the com.grp10 package
 * Adheres to this principle as it only has one responsibility- managing the execution flow of assignment evaluation. Responsibilities such as file handling, evaluation, and report generation are delegated to specialized classes (FileHandler, AssignmentEvaluator, and PdfReportGenerator respectively). This separation makes each class responsible for a distinct aspect of the functionality.
 
-##Iterator
+## Iterator
 * Separates the traversal logic of the collection(zipped files) from the collection's implementation
 
 2. OCP- public class FileHandler of the filehandler package adheres to this principle as it is open for extension but closed for modification. It relies on abstractions, like DirectoryIterator, making it easier to extend functionality (e.g., adding support for other file formats) without modifying FileHandler. If DirectoryIterator is replaced or extended with another iterator, the FileHandler logic can remain unchanged as long as the interface or method signatures are consistent.
 
-##Iterator
+## Iterator
 * The behaviour of an iterator can be easily extended without modifying the existing collection class
 
 3. Liskov Substitution Principle
